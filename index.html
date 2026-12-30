@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip Render Helper</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font: 1.05rem/1.6 system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid #8886; }
+nav a[aria-current] { font-weight: 600; text-decoration: none; color: inherit; }
+h1 { line-height: 1.2; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav><a href="index.html" aria-current="page">Home</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a></nav>
+<main>
+<h1>Clip Render Helper</h1>
+<p>Clip Render Helper is a small personal tool that runs on its user's own computer. It renders short animated video clips on Google Colab, using that user's own Google account.</p>
+
+<h2>What it does</h2>
+<ul>
+<li>Starts a Colab runtime in your account.</li>
+<li>Sends the clip project you chose to that runtime and renders it there.</li>
+<li>Downloads the finished video to your computer.</li>
+<li>Shuts down the runtime it started.</li>
+</ul>
+
+<h2>Why it asks for Google access</h2>
+<p>It asks for one permission only, Google Colab (<code>https://www.googleapis.com/auth/colaboratory</code>). It needs this to start, use, check, and stop Colab runtimes, and to check which machine types your Colab plan allows. It does not ask for access to Gmail, Google Drive, or any other Google service.</p>
+
+<h2>Your data</h2>
+<p>The sign-in token stays on your computer. The developer does not collect or share any data. Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>Contact</h2>
+<p>Open an issue on <a href="https://github.com/AgungHidayatz/clip-render-helper/issues">GitHub Issues</a>. Issues are public, so please do not post private information there.</p>
+
+<p><small>Clip Render Helper is an independent tool. It is not made or endorsed by Google.</small></p>
+</main>
+</body>
+</html>
